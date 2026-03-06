@@ -11,7 +11,7 @@ function App() {
       text: text
     };
 
-    setTodos([...todos, newTodo]);
+    setTodos([...todos,newTodo]);
   };
 
   // Delete Todo
