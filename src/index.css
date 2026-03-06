@@ -1,0 +1,85 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f4f6f9;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+form{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+input{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:5px;
+  width:250px;
+  font-size:14px;
+}
+
+button{
+  padding:8px 12px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+/* Add Button */
+form button{
+  background:#4CAF50;
+  color:white;
+}
+
+/* Todo Item */
+.todo-item{
+  background:white;
+  padding:12px;
+  margin-bottom:10px;
+  border-radius:6px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  width:350px;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Edit Button */
+.edit-btn{
+  background:#2196F3;
+  color:white;
+  margin-left:10px;
+}
+
+/* Delete Button */
+.delete-btn{
+  background:#f44336;
+  color:white;
+  margin-left:10px;
+}
+
+/* Update Button */
+.update-btn{
+  background:#ff9800;
+  color:white;
+  margin-left:10px;
+}
